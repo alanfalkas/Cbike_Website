@@ -1,0 +1,7 @@
+{
+  "name": "VeloCity Bike Shop",
+  "description": "A premium bike shop website featuring high-performance bicycles, professional maintenance services, and a community for cycling enthusiasts.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
